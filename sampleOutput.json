@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "totalResults": 4,
+  "articles": [
+    {
+      "source": { "id": "usa-today", "name": "USA Today" },
+      "author": "Saman Shafiq",
+      "title": "Everything to know about the 2026 T20 Cricket World Cup, how to watch",
+      "description": "Twenty teams, including the United States, are set to participate in the International Cricket Council tournament from Feb. 7 to March 8.",
+      "url": "https://www.usatoday.com/story/sports/2026/02/06/mens-t20-cricket-world-cup-how-to-watch/88522578007/",
+      "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/02/04/USAT/88512847007-2158310239.jpg?crop=1905,1071,x1456,y391&width=1905&height=1071&format=pjpg&auto=webp",
+      "publishedAt": "2026-02-06T08:01:33+00:00",
+      "content": "\"Feel the thrill\" as the Men's T20 World Cup returns for its 10th edition to India and Sri Lanka.\r\nTwenty teams, including the United States, will participate in the International Cricket Council (IC… [+4592 chars]"
+    },
+    {
+      "source": { "id": "news24", "name": "News24" },
+      "author": "sport",
+      "title": "England captain Stokes suffers severe facial injury after being hit by cricket ball",
+      "description": "England Test captain Ben Stokes has suffered a severe facial injury after being struck by a cricket ball.",
+      "url": "https://www.news24.com/sport/cricket/england-captain-stokes-suffers-severe-facial-injury-after-being-hit-by-cricket-ball-20260205-0940",
+      "urlToImage": "https://news24cobalt.24.co.za/resources/02a1-1fa26bf37e00-6521609a88d4-1000/format/inline/afp_20260106_89ul8f6_v1_midres_cricketausengashes.jpeg",
+      "publishedAt": "2026-02-05T15:40:27",
+      "content": "<ul><li>England Test captain Ben Stokes suffered a severe facial injury after being struck by a cricket ball.</li><li>Stokes shared a photo on social media of his swollen and bruised face.</li><li>He… [+2197 chars]"
+    },
+    {
+      "source": { "id": "espn-cric-info", "name": "ESPN Cric Info" },
+      "author": null,
+      "title": "PCB hands Umar Akmal three-year ban from all cricket | ESPNcricinfo.com",
+      "description": "Penalty after the batsman pleaded guilty to not reporting corrupt approaches | ESPNcricinfo.com",
+      "url": "http://www.espncricinfo.com/story/_/id/29103103/pcb-hands-umar-akmal-three-year-ban-all-cricket",
+      "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fi%2Fcricket%2Fcricinfo%2F1099495_800x450.jpg",
+      "publishedAt": "2020-04-27T11:41:47Z",
+      "content": "Umar Akmal's troubled cricket career has hit its biggest roadblock yet, with the PCB handing him a ban from all representative cricket for three years after he pleaded guilty of failing to report det… [+1506 chars]"
+    },
+    {
+      "source": { "id": "espn-cric-info", "name": "ESPN Cric Info" },
+      "author": null,
+      "title": "What we learned from watching the 1992 World Cup final in full again | ESPNcricinfo.com",
+      "description": "Wides, lbw calls, swing - plenty of things were different in white-ball cricket back then | ESPNcricinfo.com",
+      "url": "http://www.espncricinfo.com/story/_/id/28970907/learned-watching-1992-world-cup-final-full-again",
+      "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fi%2Fcricket%2Fcricinfo%2F1219926_1296x729.jpg",
+      "publishedAt": "2020-03-30T15:26:05Z",
+      "content": "Last week, we at ESPNcricinfo did something we have been thinking of doing for eight years now: pretend-live ball-by-ball commentary for a classic cricket match. We knew the result, yes, but we tried… [+6823 chars]"
+    }
+  ]
+}
